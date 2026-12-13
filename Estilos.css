@@ -319,37 +319,153 @@ body{
     color: var(--texto-suave);
 }
 
-/* ---------- Señales de falla ---------- */
-.fallas{
+/* ---------- Fallas comunes (acordeón con <details>, sin JavaScript) ---------- */
+.acordeon{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);   /* dos columnas en computadora */
+    gap: 16px;
+    align-items: start;       /* al abrir una, la de al lado no se estira */
     margin-top: 24px;
 }
 
-.falla{
-    padding: 20px 24px;
-    background-color: var(--gris-fondo);
-    border-left: 5px solid var(--azul-claro);
-    border-radius: 12px;
+.equipo{
+    background-color: var(--blanco);
+    border: 2px solid #E9E4DE;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.falla h3{
-    margin: 0 0 8px;
+.equipo[open]{                /* cuando está abierto */
+    border-color: var(--naranja);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* La parte que se toca para abrir */
+.equipo summary{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    cursor: pointer;          /* manito al pasar el ratón */
+    list-style: none;         /* quita el triangulito que trae el navegador */
+}
+
+.equipo summary::-webkit-details-marker{
+    display: none;            /* lo mismo para Safari y Chrome viejos */
+}
+
+.equipo summary:hover{
+    background-color: #FFF6EF;
+}
+
+.equipo-icono{
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+
+.equipo-nombre{
+    flex: 1;                  /* ocupa el espacio libre y empuja la flecha a la derecha */
+    font-size: 19px;
+    font-weight: 800;
     color: var(--azul);
 }
 
-.falla ul{
+.equipo-cantidad{
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.flecha{
+    width: 24px;
+    height: 24px;
+    transition: transform 0.25s;
+}
+
+.equipo[open] .flecha{
+    transform: rotate(180deg);   /* la flecha apunta hacia arriba al abrir */
+}
+
+/* Lista de fallas dentro de cada equipo */
+.lista-fallas{
+    list-style: none;
     margin: 0;
-    padding-left: 18px;
+    padding: 0 20px 12px;
+    animation: aparecer 0.3s ease;   /* entra suave al abrir */
 }
 
-.falla li{
-    margin: 6px 0;
+@keyframes aparecer{
+    from{ opacity: 0; transform: translateY(-6px); }
+    to{ opacity: 1; transform: translateY(0); }
 }
 
-.falla li::marker{            /* color de la viñeta */
-    color: var(--naranja);
+.lista-fallas li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 12px 0;
+    border-top: 1px solid #EFEAE4;
+}
+
+.lista-fallas strong{
+    display: block;
+    color: var(--negro);
+}
+
+.lista-fallas span{
+    display: block;
+    font-size: 14px;
+    color: var(--texto-suave);
+    line-height: 1.45;
+}
+
+/* Botoncito verde de WhatsApp en cada falla */
+.boton-consultar{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background-color: var(--verde);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.15s;
+}
+
+.boton-consultar img{
+    width: 16px;
+    height: 16px;
+}
+
+.boton-consultar:hover{
+    transform: scale(1.05);
+}
+
+/* Aviso de seguridad */
+.aviso{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 28px;
+    padding: 16px 20px;
+    background-color: #FDEEE8;
+    border-left: 5px solid var(--terracota);
+    border-radius: 12px;
+}
+
+.aviso img{
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.aviso p{
+    margin: 0;
 }
 
 /* ---------- Marcas ---------- */
@@ -586,7 +702,7 @@ body{
     }
 
     .lineas,
-    .fallas{
+    .acordeon{
         grid-template-columns: 1fr;              /* una columna */
     }
 }
@@ -632,6 +748,16 @@ body{
 
     .pie{
         padding-bottom: 90px;     /* espacio para que el botón flotante no tape el texto */
+    }
+
+    .lista-fallas li{         /* en celular el botón va debajo del texto */
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .equipo-cantidad{
+        display: none;        /* en celular solo se ve el nombre */
     }
 
     .marcas{
