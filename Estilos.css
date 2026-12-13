@@ -219,6 +219,17 @@ body{
     margin-top: 24px;
 }
 
+/* ---------- Video ---------- */
+.video{
+    display: block;
+    width: 100%;              /* ocupa todo el ancho disponible */
+    max-width: 960px;
+    aspect-ratio: 16 / 9;     /* siempre con forma de pantalla */
+    border-radius: 16px;
+    background-color: var(--negro);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
 /* ---------- Línea blanca / marrón / gris ---------- */
 .lineas{
     display: grid;
