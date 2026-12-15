@@ -7,10 +7,8 @@ Aplicación web informativa de **Reosbytec**, servicio técnico de línea blanca
 | Página | Contenido |
 |---|---|
 | `index.html` | Inicio: carátula, video de presentación, qué es la línea blanca y marcas |
-| `servicios.html` | Servicios con foto, descripción y precio, por categoría, y fallas comunes |
+| `servicios.html` | Servicios por categoría, con imagen y descripción, y fallas comunes |
 | `historia.html` | Historia del negocio con la foto de la dueña |
-| `promociones.html` | Promociones vigentes |
-| `opiniones.html` | Opiniones de clientes (nombre, foto y comentario) |
 | `consejos.html` | Consejos de mantenimiento cargados desde la API JSON |
 | `contacto.html` | Teléfono, WhatsApp, dirección, horario y mapa de Google Maps |
 
