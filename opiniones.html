@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opiniones | Reosbytec</title>
+    <meta name="description" content="Opiniones de clientes de Reosbytec sobre la calidad y la atención.">
+    <link rel="icon" href="img/mascota.svg" type="image/svg+xml">
+    <!-- Íconos de redes sociales (librería Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- ===== Encabezado: logo + nombre + menú (igual en todas las páginas) ===== -->
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="marca">
+                <img src="img/mascota.svg" alt="Mascota de Reosbytec: técnico sonriente con gorra azul y una llave">
+                <div class="marca-texto">
+                    <span class="marca-nombre">REOSBYTEC</span>
+                    <span class="marca-lema">Servicio técnico especializado en refrigeración</span>
+                </div>
+            </a>
+
+            <!-- Menú hamburguesa para celular: funciona solo con CSS (checkbox + label) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-boton" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html" class="activo">Opiniones</a></li>
+                    <li><a href="consejos.html">Consejos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== Título de la página ===== -->
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Opiniones de nuestros clientes</h1>
+                <p>La calidad de nuestro trabajo, contada por quienes nos eligieron.</p>
+            </div>
+        </section>
+
+        <!-- ===== Opiniones (reales, con permiso de cada cliente) ===== -->
+        <section class="seccion">
+            <div class="contenedor">
+                <div class="opiniones">
+                    <article class="opinion">
+                        <!-- FOTO: cambiar por la foto del cliente (con su permiso), por ejemplo img/clientes/cliente1.jpg -->
+                        <div class="opinion-foto">C1</div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p>“[Comentario real del cliente sobre la reparación y la atención.]”</p>
+                        <strong>[Nombre del cliente]</strong>
+                        <span>[Equipo reparado]</span>
+                    </article>
+                    <article class="opinion">
+                        <!-- FOTO: cambiar por la foto del cliente (con su permiso), por ejemplo img/clientes/cliente2.jpg -->
+                        <div class="opinion-foto">C2</div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p>“[Comentario real del cliente sobre la reparación y la atención.]”</p>
+                        <strong>[Nombre del cliente]</strong>
+                        <span>[Equipo reparado]</span>
+                    </article>
+                    <article class="opinion">
+                        <!-- FOTO: cambiar por la foto del cliente (con su permiso), por ejemplo img/clientes/cliente3.jpg -->
+                        <div class="opinion-foto">C3</div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p>“[Comentario real del cliente sobre la reparación y la atención.]”</p>
+                        <strong>[Nombre del cliente]</strong>
+                        <span>[Equipo reparado]</span>
+                    </article>
+                    <article class="opinion">
+                        <!-- FOTO: cambiar por la foto del cliente (con su permiso), por ejemplo img/clientes/cliente4.jpg -->
+                        <div class="opinion-foto">C4</div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p>“[Comentario real del cliente sobre la reparación y la atención.]”</p>
+                        <strong>[Nombre del cliente]</strong>
+                        <span>[Equipo reparado]</span>
+                    </article>
+                </div>
+                <div class="cta">
+                    <p>¿Ya te atendimos? Nos encantaría saber tu opinión.</p>
+                    <a class="boton boton-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20quiero%20dejar%20mi%20opini%C3%B3n%20sobre%20el%20servicio%3A" target="_blank" rel="noopener">
+                        <img src="img/iconos/chat.svg" alt=""> Dejar mi opinión
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Pie de página (igual en todas las páginas) ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <div class="pie-columna">
+                <span class="pie-marca">REOSBYTEC</span>
+                <p>Servicio técnico de línea blanca y pequeños electrodomésticos en Loja, Ecuador.</p>
+                <p>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</p>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Páginas</span>
+                <ul class="pie-enlaces">
+                    <li><a href="servicios.html">Servicios y precios</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Síguenos</span>
+                <!-- Redes sociales: CAMBIAR los "#" por los enlaces reales de Facebook e Instagram -->
+                <div class="redes">
+                    <a class="red red-facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a class="red red-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a class="red red-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="pie-copy">© 2026 Reosbytec · Loja, Ecuador</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp (siempre visible en la esquina) -->
+    <a class="whatsapp-flotante" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <img src="img/iconos/chat.svg" alt="">
+    </a>
+
+</body>
+</html>

@@ -817,3 +817,696 @@ body{
         font-size: 13px;
     }
 }
+
+/* =========================================================
+   PÁGINAS NUEVAS (servicios, historia, promociones,
+   opiniones, consejos y contacto)
+   ========================================================= */
+
+/* Opción del menú de la página en la que estás */
+.menu a.activo{
+    color: var(--naranja);
+    border-bottom: 3px solid var(--naranja);
+    padding-bottom: 4px;
+}
+
+/* El checkbox del menú hamburguesa no se ve nunca */
+.menu-toggle{
+    display: none;
+}
+
+/* El botón de tres rayitas solo aparece en pantallas chicas */
+.menu-boton{
+    display: none;
+}
+
+/* Título grande de cada página */
+.cabecera-pagina{
+    padding: 48px 0;
+    background: linear-gradient(115deg, var(--naranja) 0%, var(--naranja) 70%, var(--terracota) 70%, var(--terracota) 100%);
+    color: var(--blanco);
+}
+
+.cabecera-pagina h1{
+    margin: 0 0 8px;
+    font-size: 44px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.cabecera-pagina p{
+    margin: 0;
+    font-size: 18px;
+}
+
+/* ---------- Accesos rápidos (inicio) ---------- */
+.accesos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.acceso{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 28px 18px;
+    background-color: var(--blanco);
+    border: 2px solid #E9E4DE;
+    border-radius: 16px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--texto);
+    transition: transform 0.15s, border-color 0.15s;
+}
+
+.acceso:hover{
+    transform: translateY(-4px);
+    border-color: var(--naranja);
+}
+
+.acceso img{
+    width: 64px;
+    height: 64px;
+}
+
+.acceso strong{
+    font-size: 18px;
+    color: var(--azul);
+}
+
+.acceso span{
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+/* ---------- Servicios con precio (estilo tienda) ---------- */
+.chips-categorias{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.chips-categorias a{
+    padding: 8px 18px;
+    border: 2px solid var(--azul);
+    border-radius: 999px;
+    color: var(--azul);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.chips-categorias a:hover{
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.categoria-titulo{
+    margin-top: 40px;
+    scroll-margin-top: 120px;     /* que el menú fijo no tape el título */
+}
+
+.productos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.producto{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--blanco);
+    border: 1px solid #E9E4DE;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.producto:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.producto-foto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 170px;
+    background-color: #FFF6EF;
+}
+
+.producto-foto img{
+    width: 96px;              /* tamaño del ícono; una foto real ocupará todo */
+    height: 96px;
+}
+
+.producto-foto img[src$=".jpg"],
+.producto-foto img[src$=".png"]{
+    width: 100%;              /* si es una foto, llena todo el cuadro */
+    height: 100%;
+    object-fit: cover;
+}
+
+.producto-cuerpo{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;                  /* todas las tarjetas del mismo alto */
+    padding: 18px;
+}
+
+.producto-cuerpo h3{
+    margin: 0;
+    font-size: 18px;
+    color: var(--azul);
+    line-height: 1.3;
+}
+
+.producto-cuerpo p{
+    margin: 0;
+    flex: 1;                  /* empuja el precio y el botón hacia abajo */
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.precio{
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--negro);
+}
+
+.precio small{
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--texto-suave);
+}
+
+.boton-chico{
+    padding: 10px 16px;
+    font-size: 15px;
+}
+
+/* ---------- Historia ---------- */
+.historia{
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.historia-foto{
+    margin: 0;
+    text-align: center;
+}
+
+.historia-foto img,
+.foto-pendiente{
+    width: 100%;
+    aspect-ratio: 4 / 5;      /* foto vertical */
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.foto-pendiente{                  /* cuadro gris mientras no hay foto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--gris-fondo);
+    border: 3px dashed #D9D2C9;
+    color: var(--texto-suave);
+    font-weight: 700;
+    box-shadow: none;
+}
+
+.historia-foto figcaption{
+    margin-top: 14px;
+    color: var(--texto-suave);
+}
+
+.historia-texto p{
+    font-size: 18px;
+}
+
+.mvv{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.mvv-tarjeta{
+    padding: 24px;
+    background-color: var(--blanco);
+    border-top: 5px solid var(--naranja);
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.mvv-tarjeta h3{
+    margin: 0 0 8px;
+    color: var(--azul);
+}
+
+.mvv-tarjeta p{
+    margin: 0;
+}
+
+/* ---------- Promociones ---------- */
+.promos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.promo{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px 24px 24px;
+    background-color: var(--blanco);
+    border: 2px dashed var(--naranja);   /* borde de cupón */
+    border-radius: 18px;
+}
+
+.promo-etiqueta{
+    align-self: flex-start;
+    padding: 6px 16px;
+    background-color: var(--naranja);
+    border-radius: 8px;
+    color: var(--blanco);
+    font-size: 22px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.promo h3{
+    margin: 0;
+    font-size: 22px;
+    color: var(--azul);
+}
+
+.promo p{
+    flex: 1;
+    margin: 0;
+}
+
+.promo .boton{
+    align-self: flex-start;
+}
+
+/* ---------- Opiniones ---------- */
+.opiniones{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.opinion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 26px 20px;
+    background-color: var(--blanco);
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.opinion-foto,
+.opinion img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;       /* foto redonda */
+    object-fit: cover;
+}
+
+.opinion-foto{                    /* círculo con iniciales mientras no hay foto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--azul-claro);
+    color: var(--blanco);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.estrellas{
+    color: #F2B01E;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.opinion p{
+    margin: 0;
+    font-style: italic;
+}
+
+.opinion span{
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.cta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 36px;
+    padding: 24px 28px;
+    background-color: var(--gris-fondo);
+    border-radius: 16px;
+}
+
+.cta p{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* ---------- Consejos (API) ---------- */
+.api-info{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+    padding: 14px 20px;
+    background-color: #EEF2FA;
+    border-left: 5px solid var(--azul);
+    border-radius: 12px;
+}
+
+.api-info img{
+    width: 36px;
+    height: 36px;
+}
+
+.api-info p{
+    margin: 0;
+}
+
+.api-info a{
+    color: var(--azul);
+    font-weight: 700;
+}
+
+.filtros{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.filtro{
+    padding: 8px 18px;
+    border: 2px solid var(--azul);
+    border-radius: 999px;
+    background-color: var(--blanco);
+    color: var(--azul);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.filtro.activo,
+.filtro:hover{
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.consejos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.consejo{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 22px;
+    background-color: var(--blanco);
+    border: 1px solid #E9E4DE;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.consejo img{
+    width: 52px;
+    height: 52px;
+}
+
+.consejo-equipo{
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--naranja);
+}
+
+.consejo h3{
+    margin: 0;
+    color: var(--azul);
+}
+
+.consejo p{
+    flex: 1;
+    margin: 0;
+}
+
+.consejo-frecuencia{
+    align-self: flex-start;
+    padding: 4px 12px;
+    background-color: var(--gris-fondo);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.cargando,
+.error-api{
+    grid-column: 1 / -1;      /* ocupa todo el ancho de la cuadrícula */
+    color: var(--texto-suave);
+}
+
+.error-api{
+    padding: 16px;
+    background-color: #FDEEE8;
+    border-radius: 12px;
+    color: var(--terracota);
+}
+
+/* ---------- Mapa ---------- */
+.mapa iframe{
+    display: block;
+    width: 100%;
+    height: 420px;
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Pie de página con redes ---------- */
+.pie{
+    text-align: left;
+    padding: 40px 0 20px;
+}
+
+.pie-contenido{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+}
+
+.pie-marca{
+    font-size: 24px;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--naranja);
+}
+
+.pie-titulo{
+    display: block;
+    margin-bottom: 10px;
+    color: var(--blanco);
+    font-weight: 800;
+}
+
+.pie p{
+    margin: 6px 0;
+}
+
+.pie-enlaces{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pie-enlaces li{
+    margin: 6px 0;
+}
+
+.pie-enlaces a{
+    color: #BBBBBB;
+    text-decoration: none;
+}
+
+.pie-enlaces a:hover{
+    color: var(--naranja);
+}
+
+.redes{
+    display: flex;
+    gap: 12px;
+}
+
+.red{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    color: var(--blanco);
+    font-size: 20px;
+    text-decoration: none;
+    transition: transform 0.15s;
+}
+
+.red:hover{
+    transform: scale(1.1);
+}
+
+.red-facebook{ background-color: #1877F2; }
+.red-instagram{ background-color: #C13584; }
+.red-whatsapp{ background-color: var(--verde); }
+
+.pie-copy{
+    margin-top: 28px !important;
+    padding-top: 16px;
+    border-top: 1px solid #333333;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ---------- Pantallas medianas: menú hamburguesa ---------- */
+@media (max-width: 1100px){
+
+    .encabezado{
+        position: static;
+    }
+
+    .encabezado-contenido{
+        flex-direction: row;
+        flex-wrap: wrap;          /* el menú baja a otra fila */
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .marca{
+        flex: 1;                  /* el logo usa el espacio libre... */
+        min-width: 0;             /* ...y deja lugar a las rayitas a la derecha */
+    }
+
+    .marca-lema{
+        white-space: normal;
+    }
+
+    .menu-boton{                  /* las tres rayitas */
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .menu-boton span{
+        display: block;
+        width: 30px;
+        height: 3px;
+        border-radius: 2px;
+        background-color: var(--azul);
+    }
+
+    .menu{
+        display: none;            /* escondido hasta tocar las rayitas */
+        width: 100%;
+    }
+
+    .menu-toggle:checked ~ .menu{ /* cuando se marca el checkbox, aparece */
+        display: block;
+    }
+
+    .menu ul{
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 0;
+    }
+
+    .menu a{
+        display: block;
+        padding: 12px 4px;
+        border-top: 1px solid #EEEEEE;
+        font-size: 17px;
+    }
+
+    .menu a.activo{
+        border-bottom: 0;
+        padding-bottom: 12px;
+    }
+
+    .productos,
+    .accesos,
+    .opiniones{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .consejos,
+    .promos{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 860px){
+
+    .historia,
+    .mvv,
+    .pie-contenido{
+        grid-template-columns: 1fr;
+    }
+
+    .historia-foto{
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 520px){
+
+    .cabecera-pagina h1{
+        font-size: 32px;
+    }
+
+    .productos,
+    .accesos,
+    .opiniones,
+    .consejos,
+    .promos{
+        grid-template-columns: 1fr;
+    }
+
+    .mapa iframe{
+        height: 320px;
+    }
+
+    .pie{
+        padding-bottom: 90px;     /* espacio para el botón flotante */
+    }
+}

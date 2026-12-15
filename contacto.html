@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Reosbytec</title>
+    <meta name="description" content="Teléfono, WhatsApp, dirección y mapa de Reosbytec en Loja.">
+    <link rel="icon" href="img/mascota.svg" type="image/svg+xml">
+    <!-- Íconos de redes sociales (librería Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- ===== Encabezado: logo + nombre + menú (igual en todas las páginas) ===== -->
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="marca">
+                <img src="img/mascota.svg" alt="Mascota de Reosbytec: técnico sonriente con gorra azul y una llave">
+                <div class="marca-texto">
+                    <span class="marca-nombre">REOSBYTEC</span>
+                    <span class="marca-lema">Servicio técnico especializado en refrigeración</span>
+                </div>
+            </a>
+
+            <!-- Menú hamburguesa para celular: funciona solo con CSS (checkbox + label) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-boton" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="consejos.html">Consejos</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== Título de la página ===== -->
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Contacto</h1>
+                <p>Escríbenos, llámanos o visítanos.</p>
+            </div>
+        </section>
+
+        <!-- ===== Contacto ===== -->
+        <section class="seccion contacto" id="contacto">
+            <div class="contenedor">
+                <h2>Escríbenos o llámanos</h2>
+
+                <div class="contacto-contenido">
+                    <ul class="datos">
+                        <li>
+                            <img src="img/iconos/telefono.svg" alt="">
+                            <div>
+                                <strong>Teléfono / WhatsApp</strong>
+                                <a href="tel:+593998255644">099 825 5644</a>
+                            </div>
+                        </li>
+                        <li>
+                            <img src="img/iconos/ubicacion.svg" alt="">
+                            <div>
+                                <strong>Dirección</strong>
+                                <span>Turunuma Alto, Ciudadela Satélite Mirador, calle Málaga y Pamplona, casa C3 · Loja</span>
+                            </div>
+                        </li>
+                        <li>
+                            <img src="img/iconos/reloj.svg" alt="">
+                            <div>
+                                <strong>Horario de atención</strong>
+                                <span>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- Botones de contacto -->
+                    <div class="botones botones-contacto">
+                        <a class="boton boton-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico" target="_blank" rel="noopener">
+                            <img src="img/iconos/chat.svg" alt=""> Escríbenos por WhatsApp
+                        </a>
+                        <a class="boton boton-blanco" href="tel:+593998255644">Llamar ahora</a>
+                        <a class="boton boton-naranja" href="https://maps.app.goo.gl/cvZSwohcF3JtXDiC9" target="_blank" rel="noopener">
+                            <img src="img/iconos/ubicacion.svg" alt=""> Cómo llegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Mapa de Google Maps ===== -->
+        <section class="seccion">
+            <div class="contenedor">
+                <h2>¿Cómo llegar?</h2>
+                <p>Turunuma Alto, Ciudadela Satélite Mirador, calle Málaga y Pamplona, casa C3 · Loja</p>
+                <div class="mapa">
+                    <iframe src="https://maps.google.com/maps?q=REOSBYTEC%2C%20Turunuma%20Alto%2C%20Loja%2C%20Ecuador&amp;z=16&amp;output=embed"
+                            title="Ubicación de Reosbytec en Google Maps" loading="lazy" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Pie de página (igual en todas las páginas) ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <div class="pie-columna">
+                <span class="pie-marca">REOSBYTEC</span>
+                <p>Servicio técnico de línea blanca y pequeños electrodomésticos en Loja, Ecuador.</p>
+                <p>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</p>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Páginas</span>
+                <ul class="pie-enlaces">
+                    <li><a href="servicios.html">Servicios y precios</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Síguenos</span>
+                <!-- Redes sociales: CAMBIAR los "#" por los enlaces reales de Facebook e Instagram -->
+                <div class="redes">
+                    <a class="red red-facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a class="red red-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a class="red red-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="pie-copy">© 2026 Reosbytec · Loja, Ecuador</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp (siempre visible en la esquina) -->
+    <a class="whatsapp-flotante" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <img src="img/iconos/chat.svg" alt="">
+    </a>
+
+</body>
+</html>

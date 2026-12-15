@@ -3,18 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reosbytec | Servicio técnico de electrodomésticos</title>
-    <meta name="description" content="Reosbytec: reparación y mantenimiento de refrigeradoras, lavadoras, secadoras, aspiradoras, cafeteras y más.">
+    <title>Reosbytec | Servicio técnico de electrodomésticos en Loja</title>
+    <meta name="description" content="Reosbytec: reparación y mantenimiento de refrigeradoras, lavadoras, secadoras, microondas, aspiradoras, cafeteras y más en Loja.">
     <link rel="icon" href="img/mascota.svg" type="image/svg+xml">
+    <!-- Íconos de redes sociales (librería Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="Estilos.css">
 </head>
 <body>
 
-    <!-- ===== Encabezado: logo + nombre + menú ===== -->
+    <!-- ===== Encabezado: logo + nombre + menú (igual en todas las páginas) ===== -->
     <header class="encabezado">
         <div class="contenedor encabezado-contenido">
 
-            <a href="#inicio" class="marca">
+            <a href="index.html" class="marca">
                 <img src="img/mascota.svg" alt="Mascota de Reosbytec: técnico sonriente con gorra azul y una llave">
                 <div class="marca-texto">
                     <span class="marca-nombre">REOSBYTEC</span>
@@ -22,13 +24,21 @@
                 </div>
             </a>
 
+            <!-- Menú hamburguesa para celular: funciona solo con CSS (checkbox + label) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-boton" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+
             <nav class="menu">
                 <ul>
-                    <li><a href="#linea-blanca">Línea blanca</a></li>
-                    <li><a href="#servicios">Servicios</a></li>
-                    <li><a href="#fallas">Fallas</a></li>
-                    <li><a href="#marcas">Marcas</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="consejos.html">Consejos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
 
@@ -36,7 +46,6 @@
     </header>
 
     <main>
-
         <!-- ===== Portada ===== -->
         <section class="portada" id="inicio">
             <div class="contenedor portada-contenido">
@@ -53,10 +62,39 @@
                         <a class="boton boton-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico" target="_blank" rel="noopener">
                             <img src="img/iconos/chat.svg" alt=""> Escríbenos por WhatsApp
                         </a>
-                        <a class="boton boton-claro" href="#servicios">Ver servicios</a>
+                        <a class="boton boton-claro" href="servicios.html">Ver servicios y precios</a>
                     </div>
                 </div>
                 <img class="portada-mascota" src="img/mascota-borde-blanco.svg" alt="Mascota de Reosbytec saludando con su llave">
+            </div>
+        </section>
+
+        <!-- ===== Accesos rápidos a las otras páginas ===== -->
+        <section class="seccion">
+            <div class="contenedor">
+                <h2>Explora Reosbytec</h2>
+                <div class="accesos">
+                    <a class="acceso" href="servicios.html">
+                        <img src="img/iconos/lavadora.svg" alt="">
+                        <strong>Servicios y precios</strong>
+                        <span>Todo lo que reparamos, con precios de referencia.</span>
+                    </a>
+                    <a class="acceso" href="historia.html">
+                        <img src="img/mascota.svg" alt="">
+                        <strong>Nuestra historia</strong>
+                        <span>Quiénes somos y cómo empezamos.</span>
+                    </a>
+                    <a class="acceso" href="promociones.html">
+                        <img src="img/iconos/mantenimiento.svg" alt="">
+                        <strong>Promociones</strong>
+                        <span>Descuentos y beneficios del mes.</span>
+                    </a>
+                    <a class="acceso" href="opiniones.html">
+                        <img src="img/iconos/chat-azul.svg" alt="">
+                        <strong>Opiniones</strong>
+                        <span>Lo que dicen nuestros clientes.</span>
+                    </a>
+                </div>
             </div>
         </section>
 
@@ -73,7 +111,7 @@
         </section>
 
         <!-- ===== ¿Qué es la línea blanca? ===== -->
-        <section class="seccion" id="linea-blanca">
+        <section class="seccion seccion-gris" id="linea-blanca">
             <div class="contenedor">
                 <h2>¿Qué es la línea blanca?</h2>
                 <p>
@@ -109,415 +147,8 @@
             </div>
         </section>
 
-        <!-- ===== Servicios: tarjetas ===== -->
-        <section class="seccion seccion-gris" id="servicios">
-            <div class="contenedor">
-                <h2>Equipos que reparamos</h2>
-
-                <!-- Grupo 1: línea blanca -->
-                <h3 class="grupo-titulo">Línea blanca</h3>
-                <div class="tarjetas">
-                    <article class="tarjeta">
-                        <img src="img/iconos/refrigeradora.svg" alt="Ícono de refrigeradora">
-                        <h3>Refrigeradoras y congeladores</h3>
-                        <p>No enfrían ni congelan, hacen ruido, gotean agua o forman demasiado hielo.</p>
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/iconos/lavadora.svg" alt="Ícono de lavadora">
-                        <h3>Lavadoras</h3>
-                        <p>Hacen sonidos fuertes, no centrifugan, no desaguan o no encienden.</p>
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/iconos/secadora.svg" alt="Ícono de secadora">
-                        <h3>Secadoras</h3>
-                        <p>No calientan, tardan demasiado en secar o el tambor no gira.</p>
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/iconos/mantenimiento.svg" alt="Ícono de llave y destornillador">
-                        <h3>Mantenimiento preventivo</h3>
-                        <p>Limpieza y revisión para alargar la vida de tus equipos y evitar daños.</p>
-                    </article>
-                </div>
-
-                <!-- Grupo 2: pequeños electrodomésticos -->
-                <h3 class="grupo-titulo">Pequeños electrodomésticos</h3>
-                <div class="tarjetas">
-                    <article class="tarjeta">
-                        <img src="img/iconos/microondas.svg" alt="Ícono de microondas">
-                        <h3>Microondas</h3>
-                        <p>No calientan, el plato no gira o hacen chispas por dentro.</p>
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/iconos/aspiradora.svg" alt="Ícono de aspiradora">
-                        <h3>Aspiradoras</h3>
-                        <p>Pierden fuerza de succión, se apagan solas o hacen mucho ruido.</p>
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/iconos/cafetera.svg" alt="Ícono de cafetera">
-                        <h3>Cafeteras</h3>
-                        <p>No calientan, gotean o el agua no pasa por el filtro.</p>
-                    </article>
-
-                    <article class="tarjeta">
-                        <img src="img/iconos/tetera.svg" alt="Ícono de tetera eléctrica">
-                        <h3>Teteras eléctricas</h3>
-                        <p>No encienden, no hierven o no se apagan solas.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Fallas comunes: toca un equipo para ver sus fallas (solo HTML, sin JavaScript) ===== -->
-        <section class="seccion" id="fallas">
-            <div class="contenedor">
-                <h2>¿Qué le pasa a tu equipo?</h2>
-                <p>Toca tu electrodoméstico para ver las fallas más comunes. Si tu equipo tiene alguna, escríbenos directo por WhatsApp.</p>
-
-                <div class="acordeon">
-                    <!-- Refrigeradora y congelador -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/refrigeradora.svg" alt="">
-                            <span class="equipo-nombre">Refrigeradora y congelador</span>
-                            <span class="equipo-cantidad">5 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>No enfría ni congela</strong>
-                                    <span>Puede ser el compresor, una fuga de gas o el termostato.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20refrigeradora%20no%20enfr%C3%ADa%20ni%20congela." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Enfría poco o la comida se daña</strong>
-                                    <span>Puede ser el empaque de la puerta gastado, el condensador sucio o el ventilador.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20refrigeradora%20enfr%C3%ADa%20poco%20y%20la%20comida%20se%20da%C3%B1a." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Se llena de hielo o escarcha</strong>
-                                    <span>Suele ser una falla en el sistema de descongelamiento.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20refrigeradora%20se%20llena%20de%20hielo." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Hace ruidos fuertes</strong>
-                                    <span>Puede ser el ventilador o el compresor.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20refrigeradora%20hace%20ruidos%20fuertes." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Gotea agua</strong>
-                                    <span>Suele ser el desagüe del deshielo tapado.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20refrigeradora%20gotea%20agua." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                    <!-- Lavadora -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/lavadora.svg" alt="">
-                            <span class="equipo-nombre">Lavadora</span>
-                            <span class="equipo-cantidad">5 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>Hace sonidos fuertes o vibra mucho</strong>
-                                    <span>Pueden ser los amortiguadores, el tambor o un objeto atrapado.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20lavadora%20hace%20sonidos%20fuertes." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>No centrifuga o la ropa sale muy mojada</strong>
-                                    <span>Puede ser la bomba, el motor, la correa o el seguro de la tapa.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20lavadora%20no%20centrifuga." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>No desagua</strong>
-                                    <span>Suele ser la bomba de desagüe tapada o dañada.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20lavadora%20no%20desagua." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Gotea agua</strong>
-                                    <span>Puede ser una manguera o un empaque dañado.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20lavadora%20gotea%20agua." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>No enciende</strong>
-                                    <span>Puede ser la tarjeta electrónica o el seguro de la tapa.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20lavadora%20no%20enciende." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                    <!-- Secadora -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/secadora.svg" alt="">
-                            <span class="equipo-nombre">Secadora</span>
-                            <span class="equipo-cantidad">4 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>No calienta</strong>
-                                    <span>Puede ser la resistencia o el fusible térmico.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20secadora%20no%20calienta." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Tarda mucho en secar</strong>
-                                    <span>Suele ser el ducto de aire tapado con pelusa.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20secadora%20tarda%20mucho%20en%20secar." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>El tambor no gira</strong>
-                                    <span>Puede ser la correa o el motor.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20secadora%20no%20gira%20el%20tambor." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Hace ruido</strong>
-                                    <span>Pueden ser los rodillos o la correa.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20secadora%20hace%20ruido." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                    <!-- Microondas -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/microondas.svg" alt="">
-                            <span class="equipo-nombre">Microondas</span>
-                            <span class="equipo-cantidad">4 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>No calienta</strong>
-                                    <span>Puede ser el magnetrón, el fusible o el condensador.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20microondas%20no%20calienta." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>El plato no gira</strong>
-                                    <span>Suele ser el motor del plato.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20microondas%20no%20gira%20el%20plato." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Hace chispas</strong>
-                                    <span>Desconéctalo. Puede ser la lámina interna (mica) dañada.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20microondas%20hace%20chispas." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>No enciende o los botones no responden</strong>
-                                    <span>Puede ser el fusible, la tarjeta o el panel.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20microondas%20no%20enciende." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                    <!-- Aspiradora -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/aspiradora.svg" alt="">
-                            <span class="equipo-nombre">Aspiradora</span>
-                            <span class="equipo-cantidad">3 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>Perdió fuerza de succión</strong>
-                                    <span>Pueden ser el filtro o la manguera tapados, o el motor.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20aspiradora%20perdi%C3%B3%20fuerza%20de%20succi%C3%B3n." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Se apaga sola</strong>
-                                    <span>Puede recalentarse por un filtro sucio o fallar el motor.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20aspiradora%20se%20apaga%20sola." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Hace ruido o huele a quemado</strong>
-                                    <span>Desconéctala. Puede ser el motor.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20aspiradora%20hace%20ruido%20y%20huele%20a%20quemado." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                    <!-- Cafetera -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/cafetera.svg" alt="">
-                            <span class="equipo-nombre">Cafetera</span>
-                            <span class="equipo-cantidad">3 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>No calienta</strong>
-                                    <span>Puede ser la resistencia o el termostato.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20cafetera%20no%20calienta." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>El agua no pasa</strong>
-                                    <span>Suele ser sarro acumulado por dentro.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20cafetera%20no%20pasa%20el%20agua." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Gotea</strong>
-                                    <span>Puede ser un empaque gastado.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20cafetera%20gotea." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                    <!-- Tetera eléctrica -->
-                    <details class="equipo">
-                        <summary>
-                            <img class="equipo-icono" src="img/iconos/tetera.svg" alt="">
-                            <span class="equipo-nombre">Tetera eléctrica</span>
-                            <span class="equipo-cantidad">3 fallas comunes</span>
-                            <img class="flecha" src="img/iconos/flecha.svg" alt="">
-                        </summary>
-                        <ul class="lista-fallas">
-                            <li>
-                                <div>
-                                    <strong>No enciende</strong>
-                                    <span>Puede ser la base, el interruptor o el cable.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20tetera%20el%C3%A9ctrica%20no%20enciende." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>No se apaga sola al hervir</strong>
-                                    <span>Suele ser el termostato. No la dejes sola mientras tanto.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20tetera%20el%C3%A9ctrica%20no%20se%20apaga%20sola%20al%20hervir." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                            <li>
-                                <div>
-                                    <strong>Gotea por la base</strong>
-                                    <span>Puede ser un empaque o la resistencia dañada.</span>
-                                </div>
-                                <a class="boton-consultar" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20mi%20tetera%20el%C3%A9ctrica%20gotea%20por%20la%20base." target="_blank" rel="noopener">
-                                    <img src="img/iconos/chat.svg" alt=""> Consultar
-                                </a>
-                            </li>
-                        </ul>
-                    </details>
-
-                </div>
-
-                <!-- Aviso de seguridad -->
-                <div class="aviso">
-                    <img src="img/iconos/alerta.svg" alt="">
-                    <p><strong>Por tu seguridad:</strong> si el equipo huele a quemado, saca chispas o hay agua cerca del enchufe, desconéctalo y no lo uses hasta que lo revisemos.</p>
-                </div>
-            </div>
-        </section>
-
         <!-- ===== Marcas ===== -->
-        <section class="seccion seccion-gris" id="marcas">
+        <section class="seccion" id="marcas">
             <div class="contenedor">
                 <h2>Marcas que reparamos</h2>
                 <ul class="marcas">
@@ -529,61 +160,40 @@
             </div>
         </section>
 
-        <!-- ===== Contacto ===== -->
-        <section class="seccion contacto" id="contacto">
-            <div class="contenedor">
-                <h2>Contacto</h2>
-
-                <div class="contacto-contenido">
-                    <ul class="datos">
-                        <li>
-                            <img src="img/iconos/telefono.svg" alt="">
-                            <div>
-                                <strong>Teléfono / WhatsApp</strong>
-                                <a href="tel:+593998255644">099 825 5644</a>
-                            </div>
-                        </li>
-                        <li>
-                            <img src="img/iconos/ubicacion.svg" alt="">
-                            <div>
-                                <strong>Dirección</strong>
-                                <span>Turunuma Alto, Ciudadela Satélite Mirador, calle Málaga y Pamplona, casa C3 · Loja</span>
-                            </div>
-                        </li>
-                        <li>
-                            <img src="img/iconos/reloj.svg" alt="">
-                            <div>
-                                <strong>Horario de atención</strong>
-                                <span>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</span>
-                            </div>
-                        </li>
-                    </ul>
-
-                    <!-- Botones de contacto -->
-                    <div class="botones botones-contacto">
-                        <a class="boton boton-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico" target="_blank" rel="noopener">
-                            <img src="img/iconos/chat.svg" alt=""> Escríbenos por WhatsApp
-                        </a>
-                        <a class="boton boton-blanco" href="tel:+593998255644">Llamar ahora</a>
-                        <a class="boton boton-naranja" href="https://maps.app.goo.gl/cvZSwohcF3JtXDiC9" target="_blank" rel="noopener">
-                            <img src="img/iconos/ubicacion.svg" alt=""> Cómo llegar
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
     </main>
 
-    <!-- ===== Pie de página ===== -->
+    <!-- ===== Pie de página (igual en todas las páginas) ===== -->
     <footer class="pie">
-        <div class="contenedor">
-            <p>© 2026 Reosbytec · Servicio técnico especializado en refrigeración · Loja, Ecuador</p>
+        <div class="contenedor pie-contenido">
+            <div class="pie-columna">
+                <span class="pie-marca">REOSBYTEC</span>
+                <p>Servicio técnico de línea blanca y pequeños electrodomésticos en Loja, Ecuador.</p>
+                <p>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</p>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Páginas</span>
+                <ul class="pie-enlaces">
+                    <li><a href="servicios.html">Servicios y precios</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Síguenos</span>
+                <!-- Redes sociales: CAMBIAR los "#" por los enlaces reales de Facebook e Instagram -->
+                <div class="redes">
+                    <a class="red red-facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a class="red red-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a class="red red-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
         </div>
+        <p class="pie-copy">© 2026 Reosbytec · Loja, Ecuador</p>
     </footer>
 
     <!-- Botón flotante de WhatsApp (siempre visible en la esquina) -->
-    <a class="whatsapp-flotante" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <a class="whatsapp-flotante" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
         <img src="img/iconos/chat.svg" alt="">
     </a>
 

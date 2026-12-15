@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consejos de mantenimiento | Reosbytec</title>
+    <meta name="description" content="Consejos para cuidar refrigeradoras, lavadoras, secadoras, microondas y más.">
+    <link rel="icon" href="img/mascota.svg" type="image/svg+xml">
+    <!-- Íconos de redes sociales (librería Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- ===== Encabezado: logo + nombre + menú (igual en todas las páginas) ===== -->
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="marca">
+                <img src="img/mascota.svg" alt="Mascota de Reosbytec: técnico sonriente con gorra azul y una llave">
+                <div class="marca-texto">
+                    <span class="marca-nombre">REOSBYTEC</span>
+                    <span class="marca-lema">Servicio técnico especializado en refrigeración</span>
+                </div>
+            </a>
+
+            <!-- Menú hamburguesa para celular: funciona solo con CSS (checkbox + label) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-boton" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="consejos.html" class="activo">Consejos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== Título de la página ===== -->
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Consejos de mantenimiento</h1>
+                <p>Cuida tus equipos para que duren más.</p>
+            </div>
+        </section>
+
+        <!-- ===== Consejos cargados desde la API (archivo JSON) ===== -->
+        <section class="seccion">
+            <div class="contenedor">
+                <div class="api-info">
+                    <img src="img/iconos/mantenimiento.svg" alt="">
+                    <p>Estos consejos se cargan desde nuestra <strong>API en formato JSON</strong>:
+                        <a href="api/consejos.json" target="_blank" rel="noopener">api/consejos.json</a></p>
+                </div>
+
+                <!-- Botones para filtrar por equipo (los crea api.js) -->
+                <div class="filtros" id="filtros"></div>
+
+                <!-- Aquí api.js pone las tarjetas de consejos -->
+                <div class="consejos" id="consejos">
+                    <p class="cargando">Cargando consejos…</p>
+                </div>
+
+                <noscript><p class="nota">Activa JavaScript en tu navegador para ver los consejos.</p></noscript>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Pie de página (igual en todas las páginas) ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <div class="pie-columna">
+                <span class="pie-marca">REOSBYTEC</span>
+                <p>Servicio técnico de línea blanca y pequeños electrodomésticos en Loja, Ecuador.</p>
+                <p>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</p>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Páginas</span>
+                <ul class="pie-enlaces">
+                    <li><a href="servicios.html">Servicios y precios</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="opiniones.html">Opiniones</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Síguenos</span>
+                <!-- Redes sociales: CAMBIAR los "#" por los enlaces reales de Facebook e Instagram -->
+                <div class="redes">
+                    <a class="red red-facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a class="red red-instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a class="red red-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="pie-copy">© 2026 Reosbytec · Loja, Ecuador</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp (siempre visible en la esquina) -->
+    <a class="whatsapp-flotante" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <img src="img/iconos/chat.svg" alt="">
+    </a>
+
+    <!-- Único archivo de JavaScript: lee la API (JSON) y muestra los consejos -->
+    <script src="js/api.js"></script>
+</body>
+</html>
