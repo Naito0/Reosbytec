@@ -22,7 +22,7 @@ Aplicación web informativa de **Reosbytec**, servicio técnico de línea blanca
 
 ## Diseño
 
-Todo el diseño está en `Estilos.css` (HTML sin estilos en línea). El menú de celular funciona solo con CSS.
+Todo el diseño está en la carpeta `css/` (HTML sin estilos en línea): `general.css` tiene lo que comparten todas las páginas y cada página tiene su propio archivo (`inicio.css`, `servicios.css`, etc.). El menú de celular funciona solo con CSS.
 
 ## Imágenes
 

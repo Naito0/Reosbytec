@@ -1,0 +1,150 @@
+/* =========================================================
+   Estilos solo de la página Historia
+   ========================================================= */
+
+/* ---------- Historia ---------- */
+.historia{
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.historia-foto{
+    margin: 0;
+    text-align: center;
+}
+
+.historia-foto img{
+    width: 100%;
+    aspect-ratio: 4 / 5;      /* foto vertical */
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.historia-foto figcaption{
+    margin-top: 14px;
+    color: var(--texto-suave);
+}
+
+.historia-texto p{
+    font-size: 18px;
+}
+
+/* ---------- Historia: antecedentes, objetivos, misión y valores ---------- */
+.antecedentes{
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.antecedentes li{
+    position: relative;
+    margin-bottom: 14px;
+    padding-left: 34px;
+    font-size: 17px;
+}
+
+.antecedentes li::before{         /* visto naranja en vez de viñeta */
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--naranja);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 24px;
+    text-align: center;
+}
+
+.objetivos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));   /* se acomodan solas */
+    gap: 18px;
+}
+
+.objetivo{
+    padding: 22px;
+    background-color: var(--blanco);
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.objetivo-numero{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--azul);
+    color: var(--blanco);
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.objetivo h3{
+    margin: 12px 0 6px;
+    font-size: 17px;
+    color: var(--azul);
+}
+
+.objetivo p{
+    margin: 0;
+    font-size: 15px;
+    color: var(--texto-suave);
+}
+
+.mision{
+    margin: 0;
+    padding: 28px 32px;
+    background-color: #FFF6EF;
+    border-radius: 18px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.mision p{
+    max-width: none;
+    margin: 0 0 12px;
+}
+
+.mision p:last-child{
+    margin-bottom: 0;
+}
+
+.valores{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.valores li{
+    padding: 10px 20px;
+    background-color: var(--blanco);
+    border: 2px solid var(--naranja);
+    border-radius: 999px;
+    color: var(--azul);
+    font-weight: 700;
+}
+
+@media (max-width: 860px){
+
+    .historia{
+        grid-template-columns: 1fr;
+    }
+
+    .historia-foto{
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+}

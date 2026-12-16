@@ -1,0 +1,541 @@
+/* =========================================================
+   Estilos que comparten todas las páginas: colores, letra, cabecera, menú,
+   botones, pie de página y botón de WhatsApp.
+   Todo el diseño va en la carpeta css; el HTML solo tiene el contenido.
+   ========================================================= */
+
+/* ---------- Colores de la marca (sacados de la tarjeta) ---------- */
+/* Si quieres cambiar un color en toda la página, cámbialo solo aquí */
+:root{
+    --naranja: #CC773E;       /* naranja Reosbytec (nombre y franja) */
+    --terracota: #C15531;     /* naranja oscuro de la franja */
+    --azul: #2B4991;          /* azul marino de la cinta */
+    --azul-claro: #4C7EB2;    /* azul de la mascota */
+    --negro: #141414;
+    --blanco: #FFFFFF;
+    --gris-fondo: #F5F3F0;    /* fondo suave para secciones alternas */
+    --texto: #333333;         /* gris oscuro para leer cómodo */
+    --texto-suave: #666666;   /* gris medio para notas */
+    --verde: #178A43;         /* verde para los botones de WhatsApp */
+}
+
+/* ---------- Tipografía (archivos en la carpeta fuentes) ---------- */
+@font-face{
+    font-family: "Montserrat";
+    src: url("../fuentes/Montserrat.ttf");
+    font-weight: 100 900;     /* un solo archivo trae todos los grosores */
+    font-style: normal;
+}
+
+@font-face{
+    font-family: "Montserrat";
+    src: url("../fuentes/Montserrat-Italic.ttf");
+    font-weight: 100 900;
+    font-style: italic;
+}
+
+/* ---------- Ajustes generales ---------- */
+*{
+    box-sizing: border-box;   /* el padding no agranda las cajas */
+}
+
+html{
+    scroll-behavior: smooth;  /* el menú baja suave a cada sección */
+    scroll-padding-top: 110px;/* deja espacio para el encabezado fijo */
+}
+
+body{
+    margin: 0;                /* quita el borde blanco del navegador */
+    font-family: "Montserrat", Arial, sans-serif;
+    color: var(--texto);
+    background-color: var(--blanco);
+    line-height: 1.6;         /* separación entre líneas */
+}
+
+/* Contenedor centrado (igual que en tus prácticas) */
+.contenedor{
+    width: 90%;               /* ocupa el 90% de la pantalla */
+    max-width: 1100px;        /* pero nunca más de 1100px */
+    margin: 0 auto;           /* auto a los lados = centrado */
+}
+
+/* =========================================================
+   ENCABEZADO
+   ========================================================= */
+.encabezado{
+    position: sticky;         /* se queda pegado arriba al bajar */
+    top: 0;
+    z-index: 10;              /* queda por encima del resto */
+    background-color: var(--blanco);
+    border-bottom: 4px solid var(--naranja);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.encabezado-contenido{
+    display: flex;                    /* logo a la izquierda, menú a la derecha */
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+/* Logo: mascota + nombre */
+.marca{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;    /* quita el subrayado del enlace */
+}
+
+.marca img{
+    height: 70px;             /* tamaño de la mascota */
+    width: auto;
+}
+
+.marca-nombre{
+    display: block;
+    font-size: 30px;
+    font-weight: 900;         /* lo más grueso */
+    font-style: italic;       /* inclinado como en la tarjeta */
+    color: var(--naranja);
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.marca-lema{
+    display: block;
+    margin-top: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;/* todo en mayúsculas */
+    letter-spacing: 0.5px;
+    color: var(--azul);
+}
+
+/* Menú */
+.menu ul{
+    display: flex;            /* enlaces en fila */
+    gap: 24px;
+    list-style: none;         /* quita las viñetas */
+    margin: 0;
+    padding: 0;
+}
+
+.menu a{
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--negro);
+}
+
+.menu a:hover{                /* al pasar el ratón */
+    color: var(--naranja);
+}
+
+/* =========================================================
+   SECCIONES
+   ========================================================= */
+.seccion{
+    padding: 60px 0;          /* espacio arriba y abajo */
+}
+
+.seccion-gris{
+    background-color: var(--gris-fondo);
+}
+
+.seccion h2{
+    margin: 0 0 24px;
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--azul);
+}
+
+/* Rayita naranja debajo de cada título */
+.seccion h2::after{
+    content: "";
+    display: block;
+    width: 60px;
+    height: 5px;
+    margin-top: 8px;
+    border-radius: 3px;
+    background-color: var(--naranja);
+}
+
+.seccion p{
+    max-width: 760px;         /* líneas no tan largas = más fácil de leer */
+}
+
+.nota{
+    color: var(--texto-suave);
+    font-style: italic;
+    margin-top: 24px;
+}
+
+/* =========================================================
+   BOTONES (son enlaces <a> con forma de botón)
+   ========================================================= */
+.botones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.boton{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 999px;     /* forma de pastilla */
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;   /* animación suave al pasar el ratón */
+}
+
+.boton img{
+    width: 22px;
+    height: 22px;
+}
+
+.boton:hover{
+    transform: translateY(-2px);                     /* sube un poquito */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.boton-whatsapp{
+    background-color: var(--verde);
+    color: var(--blanco);
+}
+
+/* Botón flotante de WhatsApp */
+.whatsapp-flotante{
+    position: fixed;          /* se queda en la esquina aunque bajes */
+    right: 22px;
+    bottom: 22px;
+    z-index: 20;
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;       /* círculo */
+    background-color: var(--verde);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    transition: transform 0.15s;
+}
+
+.whatsapp-flotante img{
+    width: 32px;
+    height: 32px;
+}
+
+.whatsapp-flotante:hover{
+    transform: scale(1.08);   /* crece un poco */
+}
+
+/* =========================================================
+   PIE DE PÁGINA
+   ========================================================= */
+.pie{
+    padding: 20px 0;
+    background-color: var(--negro);
+    color: #BBBBBB;
+    text-align: center;
+    font-size: 14px;
+}
+
+.pie p{
+    margin: 0;
+}
+
+/* =========================================================
+   CELULAR Y TABLET
+   ========================================================= */
+/* Pantallas medianas (tablet) */
+@media (max-width: 860px){
+
+    .encabezado{
+        position: static;     /* en celular no se queda pegado, ocupa mucho */
+    }
+
+    .encabezado-contenido{
+        flex-direction: column;   /* logo arriba, menú abajo */
+        gap: 10px;
+    }
+
+    .menu ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 18px;
+    }
+
+}
+
+/* Pantallas pequeñas (celular) */
+@media (max-width: 520px){
+
+    .marca img{
+        height: 56px;
+    }
+
+    .marca-nombre{
+        font-size: 25px;
+    }
+
+    .marca-lema{
+        font-size: 9px;
+    }
+
+    .menu ul{
+        gap: 6px 14px;        /* menú más junto para que quepa en una fila */
+    }
+
+    .botones .boton{          /* botones a todo el ancho en celular */
+        width: 100%;
+    }
+
+    .whatsapp-flotante{
+        right: 16px;
+        bottom: 16px;
+        width: 56px;
+        height: 56px;
+    }
+
+    .pie{
+        padding-bottom: 90px;     /* espacio para que el botón flotante no tape el texto */
+    }
+
+    .menu a{
+        font-size: 15px;
+    }
+
+    .seccion{
+        padding: 44px 0;
+    }
+
+    .seccion h2{
+        font-size: 25px;
+    }
+
+}
+
+/* =========================================================
+   PÁGINAS NUEVAS (servicios, historia,
+   consejos y contacto)
+   ========================================================= */
+/* Opción del menú de la página en la que estás */
+.menu a.activo{
+    color: var(--naranja);
+    border-bottom: 3px solid var(--naranja);
+    padding-bottom: 4px;
+}
+
+/* El checkbox del menú hamburguesa no se ve nunca */
+.menu-toggle{
+    display: none;
+}
+
+/* El botón de tres rayitas solo aparece en pantallas chicas */
+.menu-boton{
+    display: none;
+}
+
+/* Título grande de cada página */
+.cabecera-pagina{
+    padding: 48px 0;
+    background: linear-gradient(115deg, var(--naranja) 0%, var(--naranja) 70%, var(--terracota) 70%, var(--terracota) 100%);
+    color: var(--blanco);
+}
+
+.cabecera-pagina h1{
+    margin: 0 0 8px;
+    font-size: 44px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.cabecera-pagina p{
+    margin: 0;
+    font-size: 18px;
+}
+
+/* ---------- Pie de página con redes ---------- */
+.pie{
+    text-align: left;
+    padding: 40px 0 20px;
+}
+
+.pie-contenido{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+}
+
+.pie-marca{
+    font-size: 24px;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--naranja);
+}
+
+.pie-titulo{
+    display: block;
+    margin-bottom: 10px;
+    color: var(--blanco);
+    font-weight: 800;
+}
+
+.pie p{
+    margin: 6px 0;
+}
+
+.pie-enlaces{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pie-enlaces li{
+    margin: 6px 0;
+}
+
+.pie-enlaces a{
+    color: #BBBBBB;
+    text-decoration: none;
+}
+
+.pie-enlaces a:hover{
+    color: var(--naranja);
+}
+
+.redes{
+    display: flex;
+    gap: 12px;
+}
+
+.red{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    color: var(--blanco);
+    font-size: 20px;
+    text-decoration: none;
+    transition: transform 0.15s;
+}
+
+.red:hover{
+    transform: scale(1.1);
+}
+
+.red-whatsapp{ background-color: var(--verde); }
+
+.red-texto{                   /* número al lado del ícono de WhatsApp */
+    align-self: center;
+    color: var(--blanco);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.red-texto:hover{
+    color: var(--naranja);
+}
+
+.pie-copy{
+    margin-top: 28px !important;
+    padding-top: 16px;
+    border-top: 1px solid #333333;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ---------- Pantallas medianas: menú hamburguesa ---------- */
+@media (max-width: 1100px){
+
+    .encabezado{
+        position: static;
+    }
+
+    .encabezado-contenido{
+        flex-direction: row;
+        flex-wrap: wrap;          /* el menú baja a otra fila */
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .marca{
+        flex: 1;                  /* el logo usa el espacio libre... */
+        min-width: 0;             /* ...y deja lugar a las rayitas a la derecha */
+    }
+
+    .marca-lema{
+        white-space: normal;
+    }
+
+    .menu-boton{                  /* las tres rayitas */
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .menu-boton span{
+        display: block;
+        width: 30px;
+        height: 3px;
+        border-radius: 2px;
+        background-color: var(--azul);
+    }
+
+    .menu{
+        display: none;            /* escondido hasta tocar las rayitas */
+        width: 100%;
+    }
+
+    .menu-toggle:checked ~ .menu{ /* cuando se marca el checkbox, aparece */
+        display: block;
+    }
+
+    .menu ul{
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 0;
+    }
+
+    .menu a{
+        display: block;
+        padding: 12px 4px;
+        border-top: 1px solid #EEEEEE;
+        font-size: 17px;
+    }
+
+    .menu a.activo{
+        border-bottom: 0;
+        padding-bottom: 12px;
+    }
+
+}
+
+@media (max-width: 860px){
+
+    .pie-contenido{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 520px){
+
+    .cabecera-pagina h1{
+        font-size: 32px;
+    }
+
+    .pie{
+        padding-bottom: 90px;     /* espacio para el botón flotante */
+    }
+
+}

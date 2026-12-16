@@ -1,0 +1,128 @@
+/* =========================================================
+   Estilos solo de la página Consejos (las tarjetas las crea js/api.js)
+   ========================================================= */
+
+/* ---------- Consejos (API) ---------- */
+.filtros{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.filtro{
+    padding: 8px 18px;
+    border: 2px solid var(--azul);
+    border-radius: 999px;
+    background-color: var(--blanco);
+    color: var(--azul);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.filtro.activo,
+.filtro:hover{
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.consejos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.consejo{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;         /* la foto respeta las esquinas redondeadas */
+    background-color: var(--blanco);
+    border: 1px solid #E9E4DE;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.consejo-foto{                /* franja de arriba: foto real o ícono */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    background-color: #FFF6EF;
+}
+
+.consejo-foto img{
+    width: 84px;              /* tamaño del ícono */
+    height: 84px;
+}
+
+.consejo-foto img[src$=".jpg"]{
+    width: 100%;              /* si es una foto, llena todo el cuadro */
+    height: 100%;
+    object-fit: cover;
+}
+
+.consejo-cuerpo{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 6px;
+    padding: 20px 22px 22px;
+}
+
+.consejo-equipo{
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--naranja);
+}
+
+.consejo h3{
+    margin: 0;
+    color: var(--azul);
+}
+
+.consejo p{
+    flex: 1;
+    margin: 0;
+}
+
+.consejo-frecuencia{
+    align-self: flex-start;
+    padding: 4px 12px;
+    background-color: var(--gris-fondo);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.cargando,
+.error-api{
+    grid-column: 1 / -1;      /* ocupa todo el ancho de la cuadrícula */
+    color: var(--texto-suave);
+}
+
+.error-api{
+    padding: 16px;
+    background-color: #FDEEE8;
+    border-radius: 12px;
+    color: var(--terracota);
+}
+
+@media (max-width: 1100px){
+
+    .consejos{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 520px){
+
+    .consejos{
+        grid-template-columns: 1fr;
+    }
+
+}
