@@ -1074,17 +1074,38 @@ body{
 .consejo{
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 22px;
+    overflow: hidden;         /* la foto respeta las esquinas redondeadas */
     background-color: var(--blanco);
     border: 1px solid #E9E4DE;
     border-radius: 16px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
 }
 
-.consejo img{
-    width: 52px;
-    height: 52px;
+.consejo-foto{                /* franja de arriba: foto real o ícono */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    background-color: #FFF6EF;
+}
+
+.consejo-foto img{
+    width: 84px;              /* tamaño del ícono */
+    height: 84px;
+}
+
+.consejo-foto img[src$=".jpg"]{
+    width: 100%;              /* si es una foto, llena todo el cuadro */
+    height: 100%;
+    object-fit: cover;
+}
+
+.consejo-cuerpo{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 6px;
+    padding: 20px 22px 22px;
 }
 
 .consejo-equipo{

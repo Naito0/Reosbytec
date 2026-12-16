@@ -49,12 +49,15 @@ function mostrarConsejos(lista) {
     lista.forEach(function (c) {
         const tarjeta = document.createElement('article');
         tarjeta.className = 'consejo';
+        // c.imagen trae la ruta de la imagen: una foto real (.jpg) o un ícono (.svg)
         tarjeta.innerHTML =
-            '<img src="img/iconos/' + c.icono + '.svg" alt="">' +
-            '<span class="consejo-equipo">' + c.equipo + '</span>' +
-            '<h3>' + c.titulo + '</h3>' +
-            '<p>' + c.consejo + '</p>' +
-            '<span class="consejo-frecuencia">' + c.frecuencia + '</span>';
+            '<div class="consejo-foto"><img src="' + c.imagen + '" alt="' + c.equipo + '" loading="lazy"></div>' +
+            '<div class="consejo-cuerpo">' +
+                '<span class="consejo-equipo">' + c.equipo + '</span>' +
+                '<h3>' + c.titulo + '</h3>' +
+                '<p>' + c.consejo + '</p>' +
+                '<span class="consejo-frecuencia">' + c.frecuencia + '</span>' +
+            '</div>';
         contenedor.appendChild(tarjeta);
     });
 }

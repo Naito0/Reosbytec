@@ -6,7 +6,7 @@
     {
       "id": 1,
       "equipo": "Refrigeradora",
-      "icono": "refrigeradora",
+      "imagen": "img/servicios/refrigeradora.jpg",
       "titulo": "Limpia el condensador",
       "consejo": "Limpia la rejilla de atrás (condensador) con una brocha cada 6 meses. Si tiene polvo, el motor trabaja más y enfría menos.",
       "frecuencia": "Cada 6 meses"
@@ -14,7 +14,7 @@
     {
       "id": 2,
       "equipo": "Refrigeradora",
-      "icono": "refrigeradora",
+      "imagen": "img/consejos/refrigeradora-puerta.jpg",
       "titulo": "Revisa el empaque de la puerta",
       "consejo": "Cierra la puerta sobre una hoja de papel. Si la sacas sin esfuerzo, el empaque no sella bien y se escapa el frío.",
       "frecuencia": "Cada 3 meses"
@@ -22,7 +22,7 @@
     {
       "id": 3,
       "equipo": "Refrigeradora",
-      "icono": "refrigeradora",
+      "imagen": "img/consejos/refrigeradora-comida.jpg",
       "titulo": "No guardes comida caliente",
       "consejo": "Deja que la comida llegue a temperatura ambiente antes de guardarla. Así el equipo no se esfuerza de más.",
       "frecuencia": "Siempre"
@@ -30,7 +30,7 @@
     {
       "id": 4,
       "equipo": "Congelador",
-      "icono": "congelador",
+      "imagen": "img/iconos/congelador.svg",
       "titulo": "No dejes que se acumule el hielo",
       "consejo": "Si el hielo pasa de medio centímetro, descongela el equipo. El exceso de hielo hace que congele peor y gaste más luz.",
       "frecuencia": "Cuando haga falta"
@@ -38,7 +38,7 @@
     {
       "id": 5,
       "equipo": "Lavadora",
-      "icono": "lavadora",
+      "imagen": "img/consejos/lavadora-tambor.jpg",
       "titulo": "No la sobrecargues",
       "consejo": "Llena el tambor solo hasta tres cuartos. El exceso de ropa desgasta los amortiguadores y la correa.",
       "frecuencia": "En cada lavada"
@@ -46,7 +46,7 @@
     {
       "id": 6,
       "equipo": "Lavadora",
-      "icono": "lavadora",
+      "imagen": "img/servicios/lavadora.jpg",
       "titulo": "Limpia el filtro de la bomba",
       "consejo": "Saca monedas, botones y pelusa del filtro. Un filtro tapado es la causa más común de que no desagüe.",
       "frecuencia": "Cada mes"
@@ -54,7 +54,7 @@
     {
       "id": 7,
       "equipo": "Lavadora",
-      "icono": "lavadora",
+      "imagen": "img/consejos/lavadora-nivel.jpg",
       "titulo": "Nivela la lavadora",
       "consejo": "Si se mueve o golpea al centrifugar, ajusta las patas para que quede firme y derecha.",
       "frecuencia": "Cada 6 meses"
@@ -62,7 +62,7 @@
     {
       "id": 8,
       "equipo": "Secadora",
-      "icono": "secadora",
+      "imagen": "img/iconos/secadora.svg",
       "titulo": "Limpia el filtro de pelusa",
       "consejo": "Quita la pelusa después de cada secada. Así seca más rápido y evitas que se recaliente.",
       "frecuencia": "En cada uso"
@@ -70,7 +70,7 @@
     {
       "id": 9,
       "equipo": "Microondas",
-      "icono": "microondas",
+      "imagen": "img/iconos/microondas.svg",
       "titulo": "Nada de metal adentro",
       "consejo": "No metas papel aluminio, cubiertos ni platos con bordes dorados: pueden sacar chispas y dañar el equipo.",
       "frecuencia": "Siempre"
@@ -78,7 +78,7 @@
     {
       "id": 10,
       "equipo": "Microondas",
-      "icono": "microondas",
+      "imagen": "img/iconos/microondas.svg",
       "titulo": "Mantén el interior limpio",
       "consejo": "Los restos de comida pegados en las paredes pueden quemarse y causar chispas. Limpia con un paño húmedo.",
       "frecuencia": "Cada semana"
@@ -86,7 +86,7 @@
     {
       "id": 11,
       "equipo": "Aspiradora",
-      "icono": "aspiradora",
+      "imagen": "img/consejos/aspiradora-filtro.jpg",
       "titulo": "Vacía el depósito y limpia el filtro",
       "consejo": "Un depósito lleno o un filtro sucio quitan fuerza de succión y recalientan el motor.",
       "frecuencia": "Después de cada uso"
@@ -94,7 +94,7 @@
     {
       "id": 12,
       "equipo": "Cafetera",
-      "icono": "cafetera",
+      "imagen": "img/iconos/cafetera.svg",
       "titulo": "Quita el sarro",
       "consejo": "Pasa una mezcla de agua y vinagre blanco por un ciclo, y luego dos ciclos solo con agua.",
       "frecuencia": "Cada mes"
@@ -102,7 +102,7 @@
     {
       "id": 13,
       "equipo": "Tetera eléctrica",
-      "icono": "tetera",
+      "imagen": "img/iconos/tetera.svg",
       "titulo": "Descalcifica la resistencia",
       "consejo": "El sarro hace que tarde más en hervir. Hierve agua con unas gotas de limón o vinagre y enjuaga bien.",
       "frecuencia": "Cada mes"
