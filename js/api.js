@@ -49,7 +49,7 @@ function mostrarConsejos(lista) {
     lista.forEach(function (c) {
         const tarjeta = document.createElement('article');
         tarjeta.className = 'consejo';
-        // c.imagen trae la ruta de la imagen: una foto real (.jpg) o un ícono (.svg)
+        // c.imagen trae la ruta de la foto del equipo
         tarjeta.innerHTML =
             '<div class="consejo-foto"><img src="' + c.imagen + '" alt="' + c.equipo + '" loading="lazy"></div>' +
             '<div class="consejo-cuerpo">' +
