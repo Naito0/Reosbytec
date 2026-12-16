@@ -1383,9 +1383,18 @@ body{
     transform: scale(1.1);
 }
 
-.red-facebook{ background-color: #1877F2; }
-.red-instagram{ background-color: #C13584; }
 .red-whatsapp{ background-color: var(--verde); }
+
+.red-texto{                   /* número al lado del ícono de WhatsApp */
+    align-self: center;
+    color: var(--blanco);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.red-texto:hover{
+    color: var(--naranja);
+}
 
 .pie-copy{
     margin-top: 28px !important;
