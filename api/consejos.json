@@ -30,7 +30,7 @@
     {
       "id": 4,
       "equipo": "Congelador",
-      "imagen": "img/iconos/congelador.svg",
+      "imagen": "img/servicios/refrigeracion-comercial.jpg",
       "titulo": "No dejes que se acumule el hielo",
       "consejo": "Si el hielo pasa de medio centímetro, descongela el equipo. El exceso de hielo hace que congele peor y gaste más luz.",
       "frecuencia": "Cuando haga falta"
@@ -62,7 +62,7 @@
     {
       "id": 8,
       "equipo": "Secadora",
-      "imagen": "img/iconos/secadora.svg",
+      "imagen": "img/consejos/lavadora-tambor.jpg",
       "titulo": "Limpia el filtro de pelusa",
       "consejo": "Quita la pelusa después de cada secada. Así seca más rápido y evitas que se recaliente.",
       "frecuencia": "En cada uso"
@@ -70,7 +70,7 @@
     {
       "id": 9,
       "equipo": "Microondas",
-      "imagen": "img/iconos/microondas.svg",
+      "imagen": "img/servicios/microondas.jpg",
       "titulo": "Nada de metal adentro",
       "consejo": "No metas papel aluminio, cubiertos ni platos con bordes dorados: pueden sacar chispas y dañar el equipo.",
       "frecuencia": "Siempre"
@@ -78,7 +78,7 @@
     {
       "id": 10,
       "equipo": "Microondas",
-      "imagen": "img/iconos/microondas.svg",
+      "imagen": "img/servicios/microondas.jpg",
       "titulo": "Mantén el interior limpio",
       "consejo": "Los restos de comida pegados en las paredes pueden quemarse y causar chispas. Limpia con un paño húmedo.",
       "frecuencia": "Cada semana"
@@ -94,7 +94,7 @@
     {
       "id": 12,
       "equipo": "Cafetera",
-      "imagen": "img/iconos/cafetera.svg",
+      "imagen": "img/servicios/cocina.jpg",
       "titulo": "Quita el sarro",
       "consejo": "Pasa una mezcla de agua y vinagre blanco por un ciclo, y luego dos ciclos solo con agua.",
       "frecuencia": "Cada mes"
@@ -102,7 +102,7 @@
     {
       "id": 13,
       "equipo": "Tetera eléctrica",
-      "imagen": "img/iconos/tetera.svg",
+      "imagen": "img/servicios/cocina.jpg",
       "titulo": "Descalcifica la resistencia",
       "consejo": "El sarro hace que tarde más en hervir. Hierve agua con unas gotas de limón o vinagre y enjuaga bien.",
       "frecuencia": "Cada mes"
