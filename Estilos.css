@@ -359,12 +359,10 @@ body{
     background-color: #FFF6EF;
 }
 
-.equipo-foto{                 /* foto real del equipo */
-    width: 56px;
-    height: 56px;
+.equipo-icono{
+    width: 48px;
+    height: 48px;
     flex-shrink: 0;
-    border-radius: 12px;
-    object-fit: cover;
 }
 
 .equipo-nombre{
@@ -439,8 +437,9 @@ body{
     transition: transform 0.15s;
 }
 
-.boton-consultar i{          /* logo de WhatsApp */
-    font-size: 16px;
+.boton-consultar img{
+    width: 16px;
+    height: 16px;
 }
 
 .boton-consultar:hover{
@@ -539,7 +538,6 @@ body{
     height: 28px;
     flex-shrink: 0;           /* el ícono no se aplasta */
     margin-top: 2px;
-    filter: brightness(0) invert(1);   /* lo pinta de blanco sin tocar el archivo */
 }
 
 .datos strong{
@@ -591,8 +589,9 @@ body{
     transition: transform 0.15s, box-shadow 0.15s;   /* animación suave al pasar el ratón */
 }
 
-.boton i{                     /* logo de WhatsApp */
-    font-size: 22px;
+.boton img{
+    width: 22px;
+    height: 22px;
 }
 
 .boton:hover{
@@ -644,9 +643,9 @@ body{
     transition: transform 0.15s;
 }
 
-.whatsapp-flotante i{
-    font-size: 34px;
-    color: var(--blanco);
+.whatsapp-flotante img{
+    width: 32px;
+    height: 32px;
 }
 
 .whatsapp-flotante:hover{
@@ -872,8 +871,7 @@ body{
     flex-direction: column;
     align-items: center;
     gap: 8px;
-    overflow: hidden;         /* la foto respeta las esquinas redondeadas */
-    padding: 0 18px 24px;
+    padding: 28px 18px;
     background-color: var(--blanco);
     border: 2px solid #E9E4DE;
     border-radius: 16px;
@@ -889,14 +887,8 @@ body{
 }
 
 .acceso img{
-    width: calc(100% + 36px); /* la foto ocupa todo el ancho de la tarjeta */
-    height: 150px;
-    margin-bottom: 10px;
-    object-fit: cover;
-}
-
-.acceso img.acceso-retrato{
-    object-position: center 20%;   /* que se vea la cara */
+    width: 64px;
+    height: 64px;
 }
 
 .acceso strong{
@@ -967,7 +959,13 @@ body{
 }
 
 .producto-foto img{
-    width: 100%;              /* la foto llena todo el cuadro */
+    width: 96px;              /* tamaño del ícono; una foto real ocupará todo */
+    height: 96px;
+}
+
+.producto-foto img[src$=".jpg"],
+.producto-foto img[src$=".png"]{
+    width: 100%;              /* si es una foto, llena todo el cuadro */
     height: 100%;
     object-fit: cover;
 }
@@ -1083,7 +1081,7 @@ body{
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
 }
 
-.consejo-foto{                /* franja de arriba con la foto */
+.consejo-foto{                /* franja de arriba: foto real o ícono */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1092,7 +1090,12 @@ body{
 }
 
 .consejo-foto img{
-    width: 100%;              /* la foto llena todo el cuadro */
+    width: 84px;              /* tamaño del ícono */
+    height: 84px;
+}
+
+.consejo-foto img[src$=".jpg"]{
+    width: 100%;              /* si es una foto, llena todo el cuadro */
     height: 100%;
     object-fit: cover;
 }
@@ -1386,6 +1389,12 @@ body{
     border: 1px solid #E9E4DE;
     border-radius: 16px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.zona img{
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
 }
 
 .zona h3{
