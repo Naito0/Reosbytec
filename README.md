@@ -23,3 +23,7 @@ Aplicación web informativa de **Reosbytec**, servicio técnico de línea blanca
 ## Diseño
 
 Todo el diseño está en `Estilos.css` (HTML sin estilos en línea). El menú de celular funciona solo con CSS.
+
+## Imágenes
+
+Las fotos de `img/servicios/` son fotos reales de trabajos de Reosbytec (no son de internet). Los íconos de `img/iconos/` fueron dibujados para este proyecto.
