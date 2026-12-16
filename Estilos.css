@@ -819,8 +819,8 @@ body{
 }
 
 /* =========================================================
-   PÁGINAS NUEVAS (servicios, historia, promociones,
-   opiniones, consejos y contacto)
+   PÁGINAS NUEVAS (servicios, historia,
+   consejos y contacto)
    ========================================================= */
 
 /* Opción del menú de la página en la que estás */
@@ -1072,121 +1072,6 @@ body{
 
 .mvv-tarjeta p{
     margin: 0;
-}
-
-/* ---------- Promociones ---------- */
-.promos{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.promo{
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 30px 24px 24px;
-    background-color: var(--blanco);
-    border: 2px dashed var(--naranja);   /* borde de cupón */
-    border-radius: 18px;
-}
-
-.promo-etiqueta{
-    align-self: flex-start;
-    padding: 6px 16px;
-    background-color: var(--naranja);
-    border-radius: 8px;
-    color: var(--blanco);
-    font-size: 22px;
-    font-weight: 900;
-    font-style: italic;
-}
-
-.promo h3{
-    margin: 0;
-    font-size: 22px;
-    color: var(--azul);
-}
-
-.promo p{
-    flex: 1;
-    margin: 0;
-}
-
-.promo .boton{
-    align-self: flex-start;
-}
-
-/* ---------- Opiniones ---------- */
-.opiniones{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.opinion{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    padding: 26px 20px;
-    background-color: var(--blanco);
-    border-radius: 16px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-    text-align: center;
-}
-
-.opinion-foto,
-.opinion img{
-    width: 90px;
-    height: 90px;
-    border-radius: 50%;       /* foto redonda */
-    object-fit: cover;
-}
-
-.opinion-foto{                    /* círculo con iniciales mientras no hay foto */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--azul-claro);
-    color: var(--blanco);
-    font-size: 26px;
-    font-weight: 800;
-}
-
-.estrellas{
-    color: #F2B01E;
-    font-size: 20px;
-    letter-spacing: 2px;
-}
-
-.opinion p{
-    margin: 0;
-    font-style: italic;
-}
-
-.opinion span{
-    font-size: 14px;
-    color: var(--texto-suave);
-}
-
-.cta{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    margin-top: 36px;
-    padding: 24px 28px;
-    background-color: var(--gris-fondo);
-    border-radius: 16px;
-}
-
-.cta p{
-    margin: 0;
-    font-size: 18px;
-    font-weight: 700;
 }
 
 /* ---------- Consejos (API) ---------- */
@@ -1473,12 +1358,7 @@ body{
 
     .productos,
     .accesos,
-    .opiniones{
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .consejos,
-    .promos{
+    .consejos{
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -1505,9 +1385,7 @@ body{
 
     .productos,
     .accesos,
-    .opiniones,
-    .consejos,
-    .promos{
+    .consejos{
         grid-template-columns: 1fr;
     }
 
