@@ -1022,24 +1022,12 @@ body{
     text-align: center;
 }
 
-.historia-foto img,
-.foto-pendiente{
+.historia-foto img{
     width: 100%;
     aspect-ratio: 4 / 5;      /* foto vertical */
     border-radius: 20px;
     object-fit: cover;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
-}
-
-.foto-pendiente{                  /* cuadro gris mientras no hay foto */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--gris-fondo);
-    border: 3px dashed #D9D2C9;
-    color: var(--texto-suave);
-    font-weight: 700;
-    box-shadow: none;
 }
 
 .historia-foto figcaption{
