@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cobertura | Reosbytec</title>
+    <meta name="description" content="Zonas de atención de Reosbytec: Loja, Catamayo, Malacatos, Vilcabamba, Cariamanga, Macará, Zamora, Saraguro y más.">
+    <link rel="icon" href="img/mascota.svg" type="image/svg+xml">
+    <!-- Íconos de redes sociales (librería Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- ===== Encabezado: logo + nombre + menú (igual en todas las páginas) ===== -->
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="marca">
+                <img src="img/mascota.svg" alt="Mascota de Reosbytec: técnico sonriente con gorra azul y una llave">
+                <div class="marca-texto">
+                    <span class="marca-nombre">REOSBYTEC</span>
+                    <span class="marca-lema">Servicio técnico especializado en refrigeración</span>
+                </div>
+            </a>
+
+            <!-- Menú hamburguesa para celular: funciona solo con CSS (checkbox + label) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-boton" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="cobertura.html" class="activo">Cobertura</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="consejos.html">Consejos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== Título de la página ===== -->
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Cobertura</h1>
+                <p>Atendemos en Loja todos los días y visitamos los cantones de la provincia.</p>
+            </div>
+        </section>
+
+        <!-- ===== Zonas que visitamos (ruta de viaje de los técnicos) ===== -->
+        <section class="seccion">
+            <div class="contenedor">
+                <h2>¿Dónde atendemos?</h2>
+                <p>Nuestros técnicos recorren estas rutas con frecuencia fija. Escríbenos para saber cuándo es la próxima visita a tu zona.</p>
+                <div class="zonas">
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Loja</h3>
+                            <span class="frecuencia frecuencia-diario">Diario</span>
+                            <p>Lunes a viernes, en el taller y a domicilio.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Malacatos y Vilcabamba</h3>
+                            <span class="frecuencia frecuencia-quincenal">Quincenal</span>
+                            <p>Una visita cada 15 días.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Catamayo</h3>
+                            <span class="frecuencia frecuencia-quincenal">Quincenal</span>
+                            <p>Una visita cada 15 días.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Cariamanga y Gonzanamá</h3>
+                            <span class="frecuencia frecuencia-quincenal">Quincenal</span>
+                            <p>Una visita cada 15 días.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Macará, Zapotillo, Pindal y Catacocha</h3>
+                            <span class="frecuencia frecuencia-quincenal">Quincenal</span>
+                            <p>Una visita cada 15 días.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Celica, Alamor, Chaguarpamba y Quilanga</h3>
+                            <span class="frecuencia frecuencia-mensual">Mensual</span>
+                            <p>Una visita al mes.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Zamora</h3>
+                            <span class="frecuencia frecuencia-mensual">Mensual</span>
+                            <p>Una visita al mes.</p>
+                        </div>
+                    </article>
+                    <article class="zona">
+                        <img src="img/iconos/ubicacion-azul.svg" alt="">
+                        <div>
+                            <h3>Saraguro</h3>
+                            <span class="frecuencia frecuencia-mensual">Mensual</span>
+                            <p>Una visita al mes.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="cta">
+                    <p>¿Estás en uno de estos lugares? Agenda la visita del técnico.</p>
+                    <a class="boton boton-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20estoy%20en%20___%20y%20quisiera%20agendar%20una%20visita%20del%20t%C3%A9cnico." target="_blank" rel="noopener">
+                        <img src="img/iconos/chat.svg" alt=""> Agendar visita
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Pie de página (igual en todas las páginas) ===== -->
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <div class="pie-columna">
+                <span class="pie-marca">REOSBYTEC</span>
+                <p>Servicio técnico de línea blanca y pequeños electrodomésticos en Loja, Ecuador.</p>
+                <p>Lunes a viernes: 8:00 a 13:00 y 15:00 a 18:00</p>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Páginas</span>
+                <ul class="pie-enlaces">
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="cobertura.html">Cobertura</a></li>
+                    <li><a href="historia.html">Nuestra historia</a></li>
+                    <li><a href="consejos.html">Consejos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="pie-columna">
+                <span class="pie-titulo">Escríbenos</span>
+                <!-- Red social: trabajamos por WhatsApp -->
+                <div class="redes">
+                    <a class="red red-whatsapp" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a class="red-texto" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener">099 825 5644</a>
+                </div>
+            </div>
+        </div>
+        <p class="pie-copy">© 2026 Reosbytec · Loja, Ecuador</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp (siempre visible en la esquina) -->
+    <a class="whatsapp-flotante" href="https://wa.me/593998255644?text=Hola%20Reosbytec%2C%20necesito%20ayuda%20con%20un%20electrodom%C3%A9stico." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <img src="img/iconos/chat.svg" alt="">
+    </a>
+
+</body>
+</html>

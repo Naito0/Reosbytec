@@ -1051,29 +1051,6 @@ body{
     font-size: 18px;
 }
 
-.mvv{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.mvv-tarjeta{
-    padding: 24px;
-    background-color: var(--blanco);
-    border-top: 5px solid var(--naranja);
-    border-radius: 14px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
-}
-
-.mvv-tarjeta h3{
-    margin: 0 0 8px;
-    color: var(--azul);
-}
-
-.mvv-tarjeta p{
-    margin: 0;
-}
-
 /* ---------- Consejos (API) ---------- */
 .filtros{
     display: flex;
@@ -1264,6 +1241,190 @@ body{
     font-size: 13px;
 }
 
+/* ---------- Historia: antecedentes, objetivos, misión y valores ---------- */
+.antecedentes{
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.antecedentes li{
+    position: relative;
+    margin-bottom: 14px;
+    padding-left: 34px;
+    font-size: 17px;
+}
+
+.antecedentes li::before{         /* visto naranja en vez de viñeta */
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--naranja);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 24px;
+    text-align: center;
+}
+
+.objetivos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));   /* se acomodan solas */
+    gap: 18px;
+}
+
+.objetivo{
+    padding: 22px;
+    background-color: var(--blanco);
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.objetivo-numero{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--azul);
+    color: var(--blanco);
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.objetivo h3{
+    margin: 12px 0 6px;
+    font-size: 17px;
+    color: var(--azul);
+}
+
+.objetivo p{
+    margin: 0;
+    font-size: 15px;
+    color: var(--texto-suave);
+}
+
+.mision{
+    margin: 0;
+    padding: 28px 32px;
+    background-color: #FFF6EF;
+    border-radius: 18px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.mision p{
+    max-width: none;
+    margin: 0 0 12px;
+}
+
+.mision p:last-child{
+    margin-bottom: 0;
+}
+
+.valores{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.valores li{
+    padding: 10px 20px;
+    background-color: var(--blanco);
+    border: 2px solid var(--naranja);
+    border-radius: 999px;
+    color: var(--azul);
+    font-weight: 700;
+}
+
+/* ---------- Cobertura ---------- */
+.cta{                             /* franja final con botón de WhatsApp */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 32px;
+    padding: 24px 28px;
+    background-color: var(--gris-fondo);
+    border-radius: 16px;
+}
+
+.cta p{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.zonas{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.zona{
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    background-color: var(--blanco);
+    border: 1px solid #E9E4DE;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.zona img{
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.zona h3{
+    margin: 0 0 6px;
+    font-size: 18px;
+    color: var(--azul);
+}
+
+.zona p{
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.frecuencia{                      /* etiqueta de color según la frecuencia */
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 999px;
+    color: var(--blanco);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.frecuencia-diario{ background-color: var(--verde); }
+.frecuencia-quincenal{ background-color: var(--azul-claro); }
+.frecuencia-mensual{ background-color: var(--naranja); }
+
+/* ---------- Contacto: correo y detalle del horario ---------- */
+.datos a.dato-correo{
+    font-size: 18px;
+}
+
+.dato-detalle{
+    display: block;
+    margin-top: 4px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
 /* ---------- Pantallas medianas: menú hamburguesa ---------- */
 @media (max-width: 1100px){
 
@@ -1341,7 +1502,7 @@ body{
 @media (max-width: 860px){
 
     .historia,
-    .mvv,
+    .zonas,
     .pie-contenido{
         grid-template-columns: 1fr;
     }
