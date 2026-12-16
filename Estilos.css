@@ -359,10 +359,12 @@ body{
     background-color: #FFF6EF;
 }
 
-.equipo-icono{
-    width: 48px;
-    height: 48px;
+.equipo-foto{                 /* foto real del equipo */
+    width: 56px;
+    height: 56px;
     flex-shrink: 0;
+    border-radius: 12px;
+    object-fit: cover;
 }
 
 .equipo-nombre{
